@@ -2,6 +2,8 @@
 
 An iOS client for the Smolish service, written in SwiftUI. This repository preserves the V2 codebase for learning, experimentation, and further development.
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > **Project status:** archived. The original App Store distribution has ended and this repository is provided as source code. It is not an official Smolish project. Before redistributing a build, review Smolish's current terms and obtain any permissions you need for its name, branding, assets, and services.
 
 ## What is included
